@@ -203,6 +203,63 @@
       font-style: italic;
     }
 
+    /* Diary pictures */
+
+    .diary-entry figure {
+      margin: 22px 0;
+    }
+
+    .diary-entry figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid #806b44;
+      box-shadow: 0 3px 10px #00000040;
+      background: #191713;
+    }
+
+    .diary-entry figcaption {
+      margin-top: 7px;
+      color: #6b5636;
+      font-size: 0.85rem;
+      font-style: italic;
+      text-align: center;
+    }
+
+    .figure-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .figure-pair figure {
+      margin: 0;
+    }
+
+    .diary-entry table {
+      width: 100%;
+      margin: 14px 0 18px;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      color: #40382b;
+    }
+
+    .diary-entry th,
+    .diary-entry td {
+      padding: 5px 9px;
+      border-bottom: 1px solid #b29b6c;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .diary-entry th {
+      color: #5b4426;
+      font-weight: normal;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-size: 0.75rem;
+    }
+
     /* Footer */
 
     footer {
@@ -248,6 +305,10 @@
 
       section h2 {
         font-size: 1.4rem;
+      }
+
+      .figure-pair {
+        grid-template-columns: 1fr;
       }
 
       .intro {
@@ -408,6 +469,275 @@
           in the history of its time, rather than simply
           moving the familiar world of Empire backwards
           by a few decades.
+        </p>
+
+      </article>
+
+      <!-- Entry 002 -->
+
+      <article class="diary-entry">
+
+        <span class="section-label">
+          Entry 002 · December 2026
+        </span>
+
+        <h3>The Faces of 1660</h3>
+
+        <p>
+          A nation in Empire is introduced by its ruler, so the first
+          visible piece of the mod is a new gallery of rulers. In
+          the base game the faction screen shows the rulers of 1700.
+          For 1660, every major nation needed the man (or, in Sweden's
+          case, the boy) who actually sat on the throne that year.
+        </p>
+
+        <p>
+          We gathered portraits of <strong>29 rulers</strong> from
+          public-domain paintings, choosing works painted as close to
+          1660 as we could find: Daniel Schultz's John II Casimir of
+          Poland (about 1660), John Michael Wright's Charles II
+          (1660–65), Charles Le Brun's young Louis XIV (1666), Adriaen
+          Hanneman's Johan de Witt for the Dutch Republic, Velázquez's
+          Philip IV of Spain, and Karl XI of Sweden, who became king
+          at the age of four. Where no good painted likeness survives,
+          a contemporary engraving stands in, as for Hungary.
+        </p>
+
+        <figure>
+          <img src="./images/portraits_rulers.jpg"
+               alt="Portraits of 29 rulers of 1660 with their game portrait cards">
+          <figcaption>
+            The 29 rulers of 1660, each with the small oval card
+            used on the faction screen.
+          </figcaption>
+        </figure>
+
+        <p>
+          Each painting is cropped to head and shoulders and set in
+          the game's own oval frame with its gold rim, so the new
+          faces sit naturally beside the flags of their nations.
+        </p>
+
+        <figure>
+          <img src="./images/portraits_ingame.jpg"
+               alt="Charles II and John II Casimir on the faction selection screen">
+          <figcaption>
+            In game: Charles II for the Kingdom of England, and John II
+            Casimir for the Polish-Lithuanian Commonwealth.
+          </figcaption>
+        </figure>
+
+      </article>
+
+      <!-- Entry 003 -->
+
+      <article class="diary-entry">
+
+        <span class="section-label">
+          Entry 003 · December 2026
+        </span>
+
+        <h3>Under Which Colours?</h3>
+
+        <p>
+          Many of the flags in Empire are anachronistic for 1660.
+          Several belong to the 18th or 19th century, and some are
+          modern national flags. So we went through every nation in
+          the game, <strong>184 in total</strong>, and asked the same
+          questions: did this state exist in 1660, what flag, banner
+          or emblem did it actually use, and is the game's flag right?
+        </p>
+
+        <table>
+          <tr><th>Verdict on the existing flag</th><th>Nations</th></tr>
+          <tr><td>Right for 1660</td><td>24</td></tr>
+          <tr><td>Plausible</td><td>35</td></tr>
+          <tr><td>Unknown (no flag on record)</td><td>68</td></tr>
+          <tr><td>Wrong for 1660</td><td>57</td></tr>
+        </table>
+
+        <p>
+          Most flags can stay. Some only needed a different flag that
+          the game already has. Spanish possessions such as the
+          Spanish Netherlands now fly the Cross of Burgundy, Portugal's
+          African colonies take the Portuguese royal arms, Norway
+          flies the Danish flag of the union, and the smaller Indian
+          states take the Mughal standard. That made
+          <strong>17 swaps</strong> without any new art.
+        </p>
+
+        <p>
+          For the remaining <strong>39 nations</strong> we drew up
+          design proposals. Where a period design is recorded, the
+          proposal follows it. Russia would carry the white-blue-red flag with the golden double eagle
+          of Tsar Aleksey's reign, the Mughals the lion and rising sun,
+          Golconda its plain turquoise banner, and Mecklenburg the
+          crowned bull's head. For peoples with no recorded flag, the
+          proposals are our own and kept deliberately simple, so they
+          do not claim more than the sources do. None of these are
+          final: they are a starting point for the finished artwork.
+        </p>
+
+        <figure>
+          <img src="./images/flag_proposals.jpg"
+               alt="Thirty-nine flag design proposals for 1660">
+          <figcaption>
+            Design proposals for 39 nations, from the Mughal lion and
+            sun to plain placeholders for nations without a recorded
+            banner. Not final artwork.
+          </figcaption>
+        </figure>
+
+        <p>
+          Once a design is settled, it is turned into all the images
+          the game needs: the waving flag on the campaign map and in battle,
+          the small flags beside the ruler's portrait, and the
+          interface icons.
+        </p>
+
+      </article>
+
+      <!-- Entry 004 -->
+
+      <article class="diary-entry">
+
+        <span class="section-label">
+          Entry 004 · December 2026
+        </span>
+
+        <h3>Start Year: 1660</h3>
+
+        <p>
+          With faces and flags in place, the nations needed their
+          1660 names and stories. England is once more the Kingdom of
+          England, just restored under Charles II. Prussia becomes
+          Brandenburg-Prussia under the Great Elector, the Dutch are
+          the United Provinces of Johan de Witt, and Poland is the
+          Polish-Lithuanian Commonwealth. Thirteen nations received
+          new descriptions, written for the situation of 1660: the
+          Commonwealth just emerging from the Deluge, France at the
+          Peace of the Pyrenees, and so on.
+        </p>
+
+        <figure>
+          <img src="./images/grand_campaign_poland.jpg"
+               alt="Grand Campaign screen with the Polish-Lithuanian Commonwealth selected">
+          <figcaption>
+            The Polish-Lithuanian Commonwealth on the campaign screen,
+            with its new description, ruler and victory conditions.
+          </figcaption>
+        </figure>
+
+        <p>
+          The first test start also moved a dozen regions to their
+          1660 owners and the calendar back forty years. The short
+          campaign now ends in 1710. Test campaigns with Poland and
+          France ran for several turns without trouble.
+        </p>
+
+      </article>
+
+      <!-- Entry 005 -->
+
+      <article class="diary-entry">
+
+        <span class="section-label">
+          Entry 005 · December 2026
+        </span>
+
+        <h3>Pike and Shot</h3>
+
+        <p>
+          The largest task lies ahead: the armies. The armies of 1660
+          looked very different from those of 1700. Infantry companies
+          still mixed musketeers with pikemen. Muskets were matchlocks,
+          bayonets had not yet arrived, and grenadiers, fusiliers and
+          western hussars were still decades away.
+        </p>
+
+        <div class="figure-pair">
+          <figure>
+            <img src="./images/concept_musketeer.jpg"
+                 alt="Concept art of a 17th-century musketeer">
+            <figcaption>Concept: the musketeer.</figcaption>
+          </figure>
+          <figure>
+            <img src="./images/concept_pikeman.jpg"
+                 alt="Concept art of a 17th-century pikeman">
+            <figcaption>Concept: the armoured pikeman.</figcaption>
+          </figure>
+        </div>
+
+        <p><strong>When does a unit belong?</strong></p>
+
+        <p>
+          Every unit type was given the decade in which it first fits
+          a 1660 campaign. Pikemen and matchlock musketeers serve from
+          the start until about 1700. Grenadiers arrive in the 1670s,
+          fusiliers in the 1680s, western hussars in the 1690s and
+          horse artillery only in the 1760s.
+        </p>
+
+        <p><strong>Two model armies</strong></p>
+
+        <p>
+          To decide what a 1660 army actually needs, we drafted
+          rosters for two nations that stand for the two main ways of
+          war of the period:
+        </p>
+
+        <ul>
+          <li>
+            <strong>France</strong>, the model army of the west:
+            matchlock musketeers and pikemen, the veteran
+            <em>vieux corps</em> and the French Guards, the King's
+            Musketeers, the Gendarmerie and regiments of horse, and
+            an artillery of cannon, culverins and falcons rather than
+            numbered pounders.
+          </li>
+          <li>
+            <strong>Poland-Lithuania</strong>, two armies in one: the
+            national contingent of winged hussars, mail-clad pancerni,
+            light banners and haiduk infantry, and the foreign
+            contingent of German-style infantry, dragoons and reiters,
+            with Cossack and Tatar allies.
+          </li>
+        </ul>
+
+        <p>
+          Most other nations will follow one of a few patterns:
+          western (Spain with its tercios, the well-drilled Dutch),
+          Swedish-Baltic with light regimental guns, eastern
+          (Muscovy's streltsy and new-order regiments), and Ottoman,
+          with janissaries, sipahis and great siege guns.
+        </p>
+
+        <p><strong>Muskets and pikes</strong></p>
+
+        <p>
+          Two mechanics carry the period on the battlefield, and both
+          are being reworked:
+        </p>
+
+        <ul>
+          <li>
+            <strong>Matchlocks.</strong> The stock game already holds
+            the beginnings of a matchlock. We are adapting and
+            extending it so that 1660 musketeers load and fire like the
+            slower, less reliable weapons of their day, fighting hand to
+            hand with sword and musket butt rather than a bayonet.
+          </li>
+          <li>
+            <strong>Pikemen.</strong> Rather than a curiosity, the
+            pike should do the job it had in the 17th century: guarding
+            the musketeers against cavalry. The pikemen are being
+            reworked to fill that role.
+          </li>
+        </ul>
+
+        <p class="diary-note">
+          Next: building the first units of the draft rosters, and
+          extending the rosters to the other nations.
         </p>
 
       </article>
