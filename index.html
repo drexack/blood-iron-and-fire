@@ -31,7 +31,11 @@
     body {
       margin: 0;
       background:
-        radial-gradient(ellipse at 50% 0%, #33291e 0%, transparent 65%),
+        radial-gradient(
+          ellipse at 50% 0%,
+          #33291e 0%,
+          transparent 65%
+        ),
         var(--walnut);
       color: var(--parchment);
       font-family: Georgia, "Times New Roman", serif;
@@ -126,12 +130,11 @@
       margin-bottom: 32px;
       padding: 28px 32px;
       color: var(--ink);
-      background:
-        linear-gradient(
-          135deg,
-          #e2d5b8,
-          #cdbb94
-        );
+      background: linear-gradient(
+        135deg,
+        #e2d5b8,
+        #cdbb94
+      );
       border: 1px solid #a68a50;
       box-shadow:
         0 5px 15px #00000055,
@@ -161,7 +164,7 @@
       margin-bottom: 7px;
     }
 
-    /* Small decorative section number */
+    /* Section labels */
 
     .section-label {
       display: block;
@@ -170,6 +173,34 @@
       font-size: 0.72rem;
       letter-spacing: 2px;
       text-transform: uppercase;
+    }
+
+    /* Development diary */
+
+    .diary-entry {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid #a58a55;
+    }
+
+    .diary-entry h3 {
+      color: #5b4426;
+      font-size: 1.3rem;
+      font-weight: normal;
+      margin-top: 8px;
+      margin-bottom: 15px;
+    }
+
+    .diary-entry strong {
+      color: #594326;
+    }
+
+    .diary-note {
+      margin-top: 25px;
+      padding: 15px;
+      border-left: 3px solid #94713a;
+      background: #cabb98;
+      font-style: italic;
     }
 
     /* Footer */
@@ -229,6 +260,7 @@
 <body>
 
   <!-- Main banner -->
+
   <header>
     <img
       src="./banner.png"
@@ -237,18 +269,23 @@
   </header>
 
   <!-- Navigation -->
+
   <nav>
     <a href="#about">About</a>
     <a href="#development">Development</a>
     <a href="#features">Features</a>
+    <a href="#diary">Dev Diary</a>
   </nav>
 
   <main>
 
     <!-- Introduction -->
+
     <div class="intro">
       <span class="eyebrow">The World in Arms · 1660</span>
+
       <h2>An Age of War and Transformation</h2>
+
       <p>
         A historical overhaul for Empire: Total War,
         exploring a world on the threshold of a new age.
@@ -256,8 +293,10 @@
     </div>
 
     <!-- About -->
+
     <section id="about">
       <span class="section-label">I · The Project</span>
+
       <h2>About the Mod</h2>
 
       <p>
@@ -274,8 +313,10 @@
     </section>
 
     <!-- Development -->
+
     <section id="development">
       <span class="section-label">II · The Workshop</span>
+
       <h2>Development</h2>
 
       <p>
@@ -291,8 +332,10 @@
     </section>
 
     <!-- Features -->
+
     <section id="features">
       <span class="section-label">III · The Vision</span>
+
       <h2>Features</h2>
 
       <ul>
@@ -304,7 +347,75 @@
       </ul>
     </section>
 
+    <!-- Development Diary -->
+
+    <section id="diary">
+      <span class="section-label">IV · The Chronicle</span>
+
+      <h2>Development Diary</h2>
+
+      <article class="diary-entry">
+
+        <span class="section-label">
+          Entry 001 · December 2026
+        </span>
+
+        <h3>Laying the Foundations</h3>
+
+        <p>
+          The first steps towards Blood, Iron & Fire have
+          begun. Before work on the campaign and its armies
+          can properly take shape, the world of 1660 needs
+          to be understood.
+        </p>
+
+        <p><strong>Cartography and the world</strong></p>
+
+        <p>
+          Researching historical maps to establish the
+          geographical foundations of the campaign,
+          including borders, territories and the political
+          landscape of the period.
+        </p>
+
+        <p><strong>Literature and historical sources</strong></p>
+
+        <p>
+          Collecting literature and reference material to
+          better understand the political, military and
+          cultural circumstances of the mid-seventeenth
+          century.
+        </p>
+
+        <p><strong>Flags and heraldry</strong></p>
+
+        <p>
+          Investigating the flags, banners and heraldic
+          traditions of the period, with particular
+          attention to historically appropriate designs.
+        </p>
+
+        <p><strong>Historical figures</strong></p>
+
+        <p>
+          Beginning research into the rulers, commanders
+          and other notable personalities who shaped
+          the era.
+        </p>
+
+        <p class="diary-note">
+          The aim is to build a campaign world grounded
+          in the history of its time, rather than simply
+          moving the familiar world of Empire backwards
+          by a few decades.
+        </p>
+
+      </article>
+    </section>
+
   </main>
+
+  <!-- Footer -->
 
   <footer>
     <div class="footer-title">BLOOD, IRON & FIRE</div>
