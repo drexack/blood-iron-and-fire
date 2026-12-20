@@ -4,11 +4,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171512">
+  <meta name="theme-color" content="#191713">
 
   <title>Blood, Iron & Fire — The World in Arms · 1660</title>
 
   <style>
+    :root {
+      --walnut: #191713;
+      --wood: #252019;
+      --leather: #30271d;
+      --brass: #b39455;
+      --gold: #d0b477;
+      --parchment: #d8c9a7;
+      --ink: #302a20;
+      --muted: #9c8c70;
+    }
+
     * {
       box-sizing: border-box;
     }
@@ -19,8 +30,10 @@
 
     body {
       margin: 0;
-      background: #171512;
-      color: #ded1b5;
+      background:
+        radial-gradient(ellipse at 50% 0%, #33291e 0%, transparent 65%),
+        var(--walnut);
+      color: var(--parchment);
       font-family: Georgia, "Times New Roman", serif;
       line-height: 1.7;
     }
@@ -29,8 +42,8 @@
 
     header {
       width: 100%;
-      background: #171512;
-      border-bottom: 2px solid #94713a;
+      background: #11100e;
+      border-bottom: 3px solid var(--brass);
     }
 
     header img {
@@ -45,88 +58,169 @@
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
-      gap: 12px 30px;
-      padding: 16px;
-      background: #24201a;
-      border-bottom: 1px solid #59472c;
+      gap: 8px 34px;
+      padding: 15px 12px;
+      background: linear-gradient(
+        180deg,
+        #30271e,
+        #211b15
+      );
+      border-bottom: 1px solid #80663c;
+      box-shadow: 0 5px 16px #00000055;
     }
 
     nav a {
-      color: #c9a45b;
+      color: var(--gold);
       text-decoration: none;
-      font-size: 0.95rem;
-      letter-spacing: 1px;
+      font-size: 0.9rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      transition: color 0.2s;
     }
 
     nav a:hover {
-      color: #f0d69b;
+      color: #fff0c8;
     }
 
-    /* Main content */
+    /* Main layout */
 
     main {
       width: 100%;
-      max-width: 900px;
+      max-width: 1000px;
       margin: auto;
-      padding: 45px 24px;
+      padding: 45px 24px 60px;
     }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 45px;
+      padding: 25px 20px;
+      border-top: 1px solid var(--brass);
+      border-bottom: 1px solid var(--brass);
+    }
+
+    .eyebrow {
+      color: var(--brass);
+      font-size: 0.8rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .intro h2 {
+      color: var(--gold);
+      font-size: clamp(1.7rem, 5vw, 2.5rem);
+      font-weight: normal;
+      margin: 8px 0;
+    }
+
+    .intro p {
+      max-width: 650px;
+      margin: 12px auto 0;
+      color: #c1b397;
+    }
+
+    /* Parchment sections */
 
     section {
-      margin-bottom: 45px;
-      padding-bottom: 30px;
-      border-bottom: 1px solid #44392a;
+      position: relative;
+      margin-bottom: 32px;
+      padding: 28px 32px;
+      color: var(--ink);
+      background:
+        linear-gradient(
+          135deg,
+          #e2d5b8,
+          #cdbb94
+        );
+      border: 1px solid #a68a50;
+      box-shadow:
+        0 5px 15px #00000055,
+        inset 0 0 25px #806b4430;
     }
 
-    h2 {
-      color: #c9a45b;
-      font-size: 1.8rem;
+    section h2 {
+      margin: 0 0 16px;
+      padding-bottom: 10px;
+      color: #5b4426;
+      font-size: 1.65rem;
       font-weight: normal;
-      letter-spacing: 1px;
-      margin-top: 0;
+      border-bottom: 1px solid #a58a55;
     }
 
-    p, li {
-      color: #c9bea9;
-      font-size: 1.05rem;
+    section p,
+    section li {
+      color: #40382b;
+      font-size: 1rem;
     }
 
-    ul {
-      padding-left: 24px;
+    section ul {
+      padding-left: 22px;
     }
 
-    li {
-      margin-bottom: 8px;
+    section li {
+      margin-bottom: 7px;
+    }
+
+    /* Small decorative section number */
+
+    .section-label {
+      display: block;
+      margin-bottom: 5px;
+      color: #887047;
+      font-size: 0.72rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
     }
 
     /* Footer */
 
     footer {
       text-align: center;
-      padding: 28px 20px;
-      background: #24201a;
-      border-top: 1px solid #59472c;
-      color: #887b64;
+      padding: 30px 20px;
+      background: linear-gradient(
+        180deg,
+        #292219,
+        #171410
+      );
+      border-top: 2px solid var(--brass);
+      color: var(--muted);
       font-size: 0.85rem;
     }
 
-    /* Mobile adjustments */
+    footer .footer-title {
+      color: var(--gold);
+      letter-spacing: 2px;
+      margin-bottom: 5px;
+    }
+
+    /* Mobile */
 
     @media (max-width: 600px) {
       nav {
-        gap: 10px 18px;
-        padding: 14px 8px;
+        gap: 8px 18px;
+        padding: 13px 8px;
       }
 
       nav a {
-        font-size: 0.85rem;
+        font-size: 0.76rem;
+        letter-spacing: 1px;
       }
 
       main {
-        padding: 30px 20px;
+        padding: 30px 14px 40px;
       }
 
-      h2 {
-        font-size: 1.5rem;
+      section {
+        padding: 22px 19px;
+        margin-bottom: 22px;
+      }
+
+      section h2 {
+        font-size: 1.4rem;
+      }
+
+      .intro {
+        padding: 20px 10px;
       }
     }
   </style>
@@ -149,10 +243,21 @@
     <a href="#features">Features</a>
   </nav>
 
-  <!-- Website content -->
   <main>
 
+    <!-- Introduction -->
+    <div class="intro">
+      <span class="eyebrow">The World in Arms · 1660</span>
+      <h2>An Age of War and Transformation</h2>
+      <p>
+        A historical overhaul for Empire: Total War,
+        exploring a world on the threshold of a new age.
+      </p>
+    </div>
+
+    <!-- About -->
     <section id="about">
+      <span class="section-label">I · The Project</span>
       <h2>About the Mod</h2>
 
       <p>
@@ -168,7 +273,9 @@
       </p>
     </section>
 
+    <!-- Development -->
     <section id="development">
+      <span class="section-label">II · The Workshop</span>
       <h2>Development</h2>
 
       <p>
@@ -183,7 +290,9 @@
       </p>
     </section>
 
+    <!-- Features -->
     <section id="features">
+      <span class="section-label">III · The Vision</span>
       <h2>Features</h2>
 
       <ul>
@@ -197,9 +306,9 @@
 
   </main>
 
-  <!-- Footer -->
   <footer>
-    Blood, Iron & Fire · The World in Arms · 1660
+    <div class="footer-title">BLOOD, IRON & FIRE</div>
+    The World in Arms · 1660
   </footer>
 
 </body>
