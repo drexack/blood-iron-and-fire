@@ -4,123 +4,203 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Blood, Iron & Fire</title>
+  <meta name="theme-color" content="#171512">
+
+  <title>Blood, Iron & Fire — The World in Arms · 1660</title>
 
   <style>
     * {
       box-sizing: border-box;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
       background: #171512;
       color: #ded1b5;
-      font-family: Georgia, serif;
+      font-family: Georgia, "Times New Roman", serif;
       line-height: 1.7;
     }
 
+    /* Main banner */
+
     header {
       width: 100%;
-      aspect-ratio: 3 / 1;
-      background-color: #171512;
-      background-image: url("banner.png");
-      background-position: center;
-      background-repeat: no-repeat;
-      background-size: contain;
+      background: #171512;
+      border-bottom: 2px solid #94713a;
     }
 
+    header img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* Navigation */
+
     nav {
-      text-align: center;
-      padding: 16px 8px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px 30px;
+      padding: 16px;
       background: #24201a;
-      border-top: 1px solid #94713a;
       border-bottom: 1px solid #59472c;
     }
 
     nav a {
       color: #c9a45b;
-      margin: 0 12px;
       text-decoration: none;
+      font-size: 0.95rem;
+      letter-spacing: 1px;
     }
 
     nav a:hover {
       color: #f0d69b;
     }
 
-    main {
-      max-width: 850px;
-      margin: auto;
-      padding: 35px 22px;
-    }
+    /* Main content */
 
-    h2 {
-      color: #c9a45b;
+    main {
+      width: 100%;
+      max-width: 900px;
+      margin: auto;
+      padding: 45px 24px;
     }
 
     section {
       margin-bottom: 45px;
+      padding-bottom: 30px;
       border-bottom: 1px solid #44392a;
-      padding-bottom: 25px;
     }
+
+    h2 {
+      color: #c9a45b;
+      font-size: 1.8rem;
+      font-weight: normal;
+      letter-spacing: 1px;
+      margin-top: 0;
+    }
+
+    p, li {
+      color: #c9bea9;
+      font-size: 1.05rem;
+    }
+
+    ul {
+      padding-left: 24px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    /* Footer */
 
     footer {
       text-align: center;
-      padding: 25px;
+      padding: 28px 20px;
+      background: #24201a;
+      border-top: 1px solid #59472c;
       color: #887b64;
       font-size: 0.85rem;
-      background: #24201a;
+    }
+
+    /* Mobile adjustments */
+
+    @media (max-width: 600px) {
+      nav {
+        gap: 10px 18px;
+        padding: 14px 8px;
+      }
+
+      nav a {
+        font-size: 0.85rem;
+      }
+
+      main {
+        padding: 30px 20px;
+      }
+
+      h2 {
+        font-size: 1.5rem;
+      }
     }
   </style>
 </head>
 
 <body>
 
-<header aria-label="Blood, Iron & Fire — The World in Arms, 1660"></header>
+  <!-- Main banner -->
+  <header>
+    <img
+      src="./banner.png"
+      alt="Blood, Iron & Fire — The World in Arms · 1660"
+    >
+  </header>
 
-<nav>
-  <a href="#about">About</a>
-  <a href="#development">Development</a>
-  <a href="#features">Features</a>
-</nav>
+  <!-- Navigation -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#development">Development</a>
+    <a href="#features">Features</a>
+  </nav>
 
-<main>
+  <!-- Website content -->
+  <main>
 
-  <section id="about">
-    <h2>About the Mod</h2>
-    <p>
-      A new world of warfare, politics and empire,
-      set around the year 1660.
-    </p>
-    <p>
-      Blood, Iron & Fire aims to bring the turbulent
-      seventeenth century to life in Empire: Total War.
-    </p>
-  </section>
+    <section id="about">
+      <h2>About the Mod</h2>
 
-  <section id="development">
-    <h2>Development</h2>
-    <p>
-      The mod is currently in development.
-      More information, screenshots and updates
-      will be published here.
-    </p>
-  </section>
+      <p>
+        Blood, Iron & Fire is a historical overhaul for
+        Empire: Total War, set around the year 1660.
+      </p>
 
-  <section id="features">
-    <h2>Features</h2>
-    <ul>
-      <li>A new historical starting period: 1660</li>
-      <li>Reworked armies, uniforms and equipment</li>
-      <li>New factions and historical conflicts</li>
-      <li>An expanded seventeenth-century world</li>
-    </ul>
-  </section>
+      <p>
+        A time of shifting alliances, religious conflict,
+        dynastic ambition and rapidly changing warfare.
+        The mod aims to bring the turbulent seventeenth
+        century to life on a global scale.
+      </p>
+    </section>
 
-</main>
+    <section id="development">
+      <h2>Development</h2>
 
-<footer>
-  Blood, Iron & Fire · The World in Arms · 1660
-</footer>
+      <p>
+        The mod is currently in development.
+        This website will serve as a central place
+        for development updates, historical research,
+        screenshots and previews.
+      </p>
+
+      <p>
+        More information will follow as development progresses.
+      </p>
+    </section>
+
+    <section id="features">
+      <h2>Features</h2>
+
+      <ul>
+        <li>A new historical starting period: 1660</li>
+        <li>Reworked armies, uniforms and equipment</li>
+        <li>New factions and historical conflicts</li>
+        <li>An expanded seventeenth-century world</li>
+        <li>Historical research and attention to period detail</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    Blood, Iron & Fire · The World in Arms · 1660
+  </footer>
 
 </body>
 </html>
