@@ -191,6 +191,45 @@
       margin-bottom: 15px;
     }
 
+    .diary-entry > summary {
+      position: relative;
+      padding-right: 40px;
+      list-style: none;
+      cursor: pointer;
+    }
+
+    .diary-entry > summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .diary-entry > summary::after {
+      content: "+";
+      position: absolute;
+      top: 50%;
+      right: 8px;
+      transform: translateY(-50%);
+      color: #7a5c2e;
+      font-size: 1.6rem;
+      line-height: 1;
+    }
+
+    .diary-entry:not([open]) > summary h3 {
+      margin-bottom: 0;
+    }
+
+    .diary-entry[open] > summary::after {
+      content: "\2013";
+    }
+
+    .diary-entry > summary:hover h3 {
+      color: #8a5a1c;
+    }
+
+    .diary-entry > summary:focus-visible {
+      outline: 2px solid #8a6a35;
+      outline-offset: 6px;
+    }
+
     .diary-entry strong {
       color: #594326;
     }
@@ -420,13 +459,13 @@
 
       <h2>Development Diary</h2>
 
-      <article class="diary-entry">
-
-        <span class="section-label">
-          Entry 001 · December 2026
-        </span>
-
-        <h3>Laying the Foundations</h3>
+      <details class="diary-entry">
+        <summary>
+          <span class="section-label">
+            Entry 001 · December 2026
+          </span>
+          <h3>Laying the Foundations</h3>
+        </summary>
 
         <p>
           The first steps towards Blood, Iron & Fire have
@@ -476,17 +515,17 @@
           by a few decades.
         </p>
 
-      </article>
+      </details>
 
       <!-- Entry 002 -->
 
-      <article class="diary-entry">
-
-        <span class="section-label">
-          Entry 002 · December 2026
-        </span>
-
-        <h3>The Faces of 1660</h3>
+      <details class="diary-entry">
+        <summary>
+          <span class="section-label">
+            Entry 002 · December 2026
+          </span>
+          <h3>The Faces of 1660</h3>
+        </summary>
 
         <p>
           A nation in Empire is introduced by its ruler, so the first
@@ -532,17 +571,17 @@
           </figcaption>
         </figure>
 
-      </article>
+      </details>
 
       <!-- Entry 003 -->
 
-      <article class="diary-entry">
-
-        <span class="section-label">
-          Entry 003 · December 2026
-        </span>
-
-        <h3>Under Which Colours?</h3>
+      <details class="diary-entry">
+        <summary>
+          <span class="section-label">
+            Entry 003 · December 2026
+          </span>
+          <h3>Under Which Colours?</h3>
+        </summary>
 
         <p>
           Many of the flags in Empire are anachronistic for 1660.
@@ -600,17 +639,17 @@
           interface icons.
         </p>
 
-      </article>
+      </details>
 
       <!-- Entry 004 -->
 
-      <article class="diary-entry">
-
-        <span class="section-label">
-          Entry 004 · December 2026
-        </span>
-
-        <h3>Start Year: 1660</h3>
+      <details class="diary-entry">
+        <summary>
+          <span class="section-label">
+            Entry 004 · December 2026
+          </span>
+          <h3>Start Year: 1660</h3>
+        </summary>
 
         <p>
           With faces and flags in place, the nations needed their
@@ -640,17 +679,17 @@
           France ran for several turns without trouble.
         </p>
 
-      </article>
+      </details>
 
       <!-- Entry 005 -->
 
-      <article class="diary-entry">
-
-        <span class="section-label">
-          Entry 005 · December 2026
-        </span>
-
-        <h3>Pike and Shot</h3>
+      <details class="diary-entry">
+        <summary>
+          <span class="section-label">
+            Entry 005 · December 2026
+          </span>
+          <h3>Pike and Shot</h3>
+        </summary>
 
         <p>
           The largest task lies ahead: the armies. The armies of 1660
@@ -745,17 +784,17 @@
           extending the rosters to the other nations.
         </p>
 
-      </article>
+      </details>
 
       <!-- Entry 006 -->
 
-      <article class="diary-entry">
-
-        <span class="section-label">
-          Entry 006 · December 2026
-        </span>
-
-        <h3>The World Is Set in Motion</h3>
+      <details class="diary-entry">
+        <summary>
+          <span class="section-label">
+            Entry 006 · December 2026
+          </span>
+          <h3>The World Is Set in Motion</h3>
+        </summary>
 
         <p>
           The 1660 campaign can now be played. It starts in the right
@@ -809,17 +848,17 @@
           <a href="https://github.com/drexack/EmpireSlowTurnFix">EmpireSlowTurnFix</a>.
         </p>
 
-      </article>
+      </details>
 
       <!-- Entry 007 -->
 
-      <article class="diary-entry">
-
-        <span class="section-label">
-          Entry 007 · December 2026
-        </span>
-
-        <h3>Three Armies Take the Field</h3>
+      <details class="diary-entry">
+        <summary>
+          <span class="section-label">
+            Entry 007 · December 2026
+          </span>
+          <h3>Three Armies Take the Field</h3>
+        </summary>
 
         <p>
           England, France and Spain are the first nations with complete
@@ -969,7 +1008,215 @@
           Next: the United Provinces, followed by the other major powers.
         </p>
 
-      </article>
+      </details>
+
+      <!-- Entry 008 -->
+
+      <details class="diary-entry">
+        <summary>
+          <span class="section-label">
+            Entry 008 · December 2026
+          </span>
+          <h3>From Sketch to Banner</h3>
+        </summary>
+
+        <p>
+          The banner at the top of this page has come a long way. It is
+          also the pattern for the artwork that will follow, so here is
+          how it was made.
+        </p>
+
+        <p><strong>The first attempt</strong></p>
+
+        <p>
+          Our first banner was a single picture, generated by AI in one
+          go. It was dark and dramatic, but we had little say in the
+          details. The pikes point wherever they like, and the man who
+          fires the musket wears a breastplate, which by then belonged to
+          the pikemen.
+        </p>
+
+        <figure>
+          <a href="./images/banner_1_first.jpg"><img src="./images/banner_1_first.jpg" alt="First banner, a dark battle scene generated in one piece"></a>
+          <figcaption>The first banner, generated in one piece.</figcaption>
+        </figure>
+
+        <p><strong>The draft</strong></p>
+
+        <p>
+          So we started again with a sketch. It settled everything that
+          matters: the large musketeer on the right, the block of pikes
+          behind him, the line of fire leading to the title, and the
+          fallen in the foreground.
+        </p>
+
+        <figure>
+          <a href="./images/banner_2_sketch.jpg"><img src="./images/banner_2_sketch.jpg" alt="Ink sketch of the new banner"></a>
+          <figcaption>The draft. Every figure already has its place.</figcaption>
+        </figure>
+
+        <p><strong>The figures</strong></p>
+
+        <p>
+          Next, a pose guide was drawn for each man, a simple grey
+          mannequin. It fixes how he stands, which hand goes where and
+          what he carries. Only then did the AI paint him, one man at a
+          time. When a hand was wrong or a saddle looked like a cowboy's,
+          the picture went back.
+        </p>
+
+        <figure>
+          <a href="./images/banner_3_figures.jpg"><img src="./images/banner_3_figures.jpg" alt="Grey pose guides above, the painted soldiers below"></a>
+          <figcaption>Pose guides above, painted figures below.</figcaption>
+        </figure>
+
+        <p><strong>Putting it together</strong></p>
+
+        <p>
+          The finished men were cut out and placed in the scene rank by
+          rank, following the draft. Pikemen and staff came first, then
+          the large musketeer and the three firing ranks, then smoke, sky
+          and ground, and at last the title and the fallen.
+        </p>
+
+        <div class="figure-pair">
+          <figure>
+            <a href="./images/banner_4_pikemen.jpg"><img src="./images/banner_4_pikemen.jpg" alt="Painted pikemen in the ink sketch"></a>
+            <figcaption>The pike block takes its place.</figcaption>
+          </figure>
+          <figure>
+            <a href="./images/banner_5_musketeers.jpg"><img src="./images/banner_5_musketeers.jpg" alt="Painted musketeers added to the sketch"></a>
+            <figcaption>Three ranks of musketeers join.</figcaption>
+          </figure>
+        </div>
+
+        <div class="figure-pair">
+          <figure>
+            <a href="./images/banner_6_sky.jpg"><img src="./images/banner_6_sky.jpg" alt="Smoke, sky and ground added"></a>
+            <figcaption>Smoke, sky and ground.</figcaption>
+          </figure>
+          <figure>
+            <a href="./images/banner_7_fallen.jpg"><img src="./images/banner_7_fallen.jpg" alt="Golden title and fallen soldiers added"></a>
+            <figcaption>The title and the fallen.</figcaption>
+          </figure>
+        </div>
+
+        <figure>
+          <a href="./images/banner.jpg"><img src="./images/banner.jpg" alt="The finished banner"></a>
+          <figcaption>The finished banner. Click any picture to see it larger.</figcaption>
+        </figure>
+
+        <p><strong>Who does what</strong></p>
+
+        <p>
+          The art direction is 100% human. We decide what a picture shows,
+          who stands where, how he holds his weapon, what he wears, which
+          light falls on him, and what is thrown away. The AI paints the
+          pieces: the figures, and in the banner also smoke, sky and
+          ground. The reason is simple: we lack the artistic talent to
+          paint them ourselves.
+        </p>
+
+        <p><strong>What comes next</strong></p>
+
+        <p>
+          The new artwork for the mod will likely follow the same path,
+          from draft to pose guides, to single figures, to the finished
+          picture. The first candidates are the loading screens, where the
+          stock game shows redcoats and even the Stars and Stripes, and
+          the event pictures that belong to a later century.
+        </p>
+
+      </details>
+
+      <!-- Entry 009 -->
+
+      <details class="diary-entry">
+        <summary>
+          <span class="section-label">
+            Entry 009 · December 2026
+          </span>
+          <h3>Ideas for a New Age</h3>
+        </summary>
+
+        <p>
+          Units and borders are only half of an era. We are now collecting
+          ideas for the rest: what scholars can discover, who may appear
+          in your nation, and which news reaches your court. None of this
+          is in the game yet, and not everything will make it.
+        </p>
+
+        <p><strong>Technologies</strong></p>
+
+        <p>
+          The stock game begins in 1700 and soon moves on to steam engines
+          and percussion caps. The mod begins 40 years earlier, so the
+          first decades need discoveries of their own. Some candidates:
+        </p>
+
+        <table>
+          <tr><th>Field</th><th>Possible technologies</th></tr>
+          <tr><td>Army</td><td>Flintlock musket, paper cartridges, printed drill books, plug and later socket bayonet, war commissaries</td></tr>
+          <tr><td>Artillery</td><td>Red-hot shot, ricochet fire, standard calibres</td></tr>
+          <tr><td>Navy</td><td>Line of battle, lead sheathing against shipworm, bomb vessels, pendulum clocks for finding the longitude</td></tr>
+          <tr><td>Trade and state</td><td>Mercantilism, free ports, political arithmetic, a national bank, religious toleration</td></tr>
+          <tr><td>Industry and farming</td><td>Royal manufactories, stocking frame, ribbon loom, water meadows, windmill drainage</td></tr>
+        </table>
+
+        <p>
+          The sea clocks are a good example. Christiaan Huygens had his
+          pendulum clocks tested on English ships in the 1660s. The first
+          reports were splendid, but on a rolling deck the pendulum was
+          never reliable.
+        </p>
+
+        <p><strong>People of the time</strong></p>
+
+        <p>
+          The game can bring historical people into your service, but most
+          of those it knows belong to the 18th century. These would fit
+          1660:
+        </p>
+
+        <table>
+          <tr><th>Role</th><th>Candidates</th></tr>
+          <tr><td>Scholars</td><td>Christiaan Huygens, Robert Hooke, Robert Boyle, Antonie van Leeuwenhoek, Johannes Hevelius, Giovanni Cassini, Gottfried Wilhelm Leibniz, Christopher Wren</td></tr>
+          <tr><td>Generals</td><td>Turenne, Condé, Raimondo Montecuccoli, Jan Sobieski, Georg von Derfflinger</td></tr>
+          <tr><td>Admirals</td><td>Michiel de Ruyter, Abraham Duquesne, Edward Montagu</td></tr>
+          <tr><td>Adventurers and spies</td><td>Aphra Behn, who spied for Charles II before she wrote for the stage, Thomas Blood, Henry Morgan</td></tr>
+        </table>
+
+        <p><strong>News from the world</strong></p>
+
+        <p>
+          The stock game has 177 historical events, but the earliest is
+          dated 1700. For the first 40 years there would be no news at
+          all. We want to fill the gap with things that happen whatever
+          the player does: discoveries, disasters, books and crimes. Wars
+          and treaties stay out, because your campaign may go quite
+          differently.
+        </p>
+
+        <table>
+          <tr><th>Year</th><th>Possible event</th></tr>
+          <tr><td>1661</td><td>A bank in Stockholm issues the first banknotes in Europe. A few years later it is bankrupt.</td></tr>
+          <tr><td>1662</td><td>Paris gets coaches with fixed routes for five sols a ride, an idea of Blaise Pascal.</td></tr>
+          <tr><td>1665</td><td>The plague comes to London.</td></tr>
+          <tr><td>1666</td><td>The Great Fire destroys much of the City of London.</td></tr>
+          <tr><td>1667</td><td>The Paris physician Jean-Baptiste Denis transfuses lamb's blood into a feverish boy. The boy survives.</td></tr>
+          <tr><td>1669</td><td>Hennig Brand of Hamburg looks for gold in boiled-down urine and discovers phosphorus.</td></tr>
+          <tr><td>1671</td><td>Thomas Blood tries to steal the English Crown Jewels. The King pardons him and gives him land.</td></tr>
+          <tr><td>1680</td><td>A great comet frightens half the world.</td></tr>
+          <tr><td>1684</td><td>London holds a frost fair on the frozen Thames.</td></tr>
+          <tr><td>1687</td><td>Isaac Newton publishes his <em>Principia</em>.</td></tr>
+        </table>
+
+        <p class="diary-note">
+          Next: turning the first of these ideas into the game, and then
+          the United Provinces.
+        </p>
+
+      </details>
     </section>
 
   </main>
