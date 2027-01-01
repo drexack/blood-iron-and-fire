@@ -3,7 +3,8 @@ A historical overhaul for Empire: Total War, set around 1660.
 
 ## Licence
 
-The MIT licence in `LICENSE` does not apply to the museum pictures listed here. They are paintings of the 17th century; each keeps the licence given in the table.
+The MIT licence in `LICENSE` does not apply to pictures of museum paintings on this site. That includes the portraits in `images/portraits_rulers.jpg` and `images/portraits_ingame.jpg`, which were made from public-domain paintings.
+The paintings of the 17th century listed here keep the licence given in the table. For Khotyn and ’s-Hertogenbosch no page of the museum itself was found, so those links lead to other sources.
 The `loading_` pictures are screenshots from the mod: the paintings in them are cropped, a little darker and warmer, and extended at the lower edge with their own paint.
 
 | File | Painting | Painter | Museum | Licence |
