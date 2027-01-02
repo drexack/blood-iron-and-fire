@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#191713">
+  <meta name="theme-color" content="#3a2d21">
 
   <title>Blood, Iron & Fire — The World in Arms · 1660</title>
 
@@ -32,11 +32,12 @@
       margin: 0;
       background:
         radial-gradient(
-          ellipse at 50% 0%,
-          #33291e 0%,
-          transparent 65%
+          ellipse 75% 900px at 50% 0,
+          #0000,
+          #0000002e
         ),
-        var(--walnut);
+        url("images/walnut.jpg") 50% 0 / 1920px;
+      background-color: #3a2d21;
       color: var(--parchment);
       font-family: Georgia, "Times New Roman", serif;
       line-height: 1.7;
@@ -46,8 +47,30 @@
 
     header {
       width: 100%;
+      position: relative;
       background: #11100e;
-      border-bottom: 3px solid var(--brass);
+    }
+
+    /* The brass line of the game's menu */
+
+    header::after,
+    footer::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      z-index: 2;
+      height: 28px;
+      background: url("images/brass_line.png") 0 0 / 8px 28px repeat-x;
+      pointer-events: none;
+    }
+
+    header::after {
+      bottom: -16px;
+    }
+
+    footer::before {
+      top: -8px;
     }
 
     header img {
@@ -63,13 +86,11 @@
       justify-content: center;
       flex-wrap: wrap;
       gap: 8px 34px;
-      padding: 15px 12px;
-      background: linear-gradient(
-        180deg,
-        #30271e,
-        #211b15
-      );
-      border-bottom: 1px solid #80663c;
+      padding: 24px 12px 15px;
+      background:
+        linear-gradient(#ffffff0a, #00000038),
+        url("images/walnut.jpg") 50% -700px / 1920px;
+      border-bottom: 1px solid #100b07;
       box-shadow: 0 5px 16px #00000055;
     }
 
@@ -98,13 +119,14 @@
     .intro {
       text-align: center;
       margin-bottom: 45px;
-      padding: 25px 20px;
-      border-top: 1px solid var(--brass);
-      border-bottom: 1px solid var(--brass);
+      padding: 34px 20px;
+      background:
+        url("images/brass_rule.png") 50% 0 / 100% 14px no-repeat,
+        url("images/brass_rule.png") 50% 100% / 100% 14px no-repeat;
     }
 
     .eyebrow {
-      color: var(--brass);
+      color: #c9aa68;
       font-size: 0.8rem;
       letter-spacing: 3px;
       text-transform: uppercase;
@@ -120,7 +142,7 @@
     .intro p {
       max-width: 650px;
       margin: 12px auto 0;
-      color: #c1b397;
+      color: #d6c8aa;
     }
 
     /* Parchment sections */
@@ -130,24 +152,20 @@
       margin-bottom: 32px;
       padding: 28px 32px;
       color: var(--ink);
-      background: linear-gradient(
-        135deg,
-        #e2d5b8,
-        #cdbb94
-      );
-      border: 1px solid #a68a50;
+      background: #d5c8ad url("images/paper.jpg") 0 0 / 1024px;
+      border: 1px solid #1a120b;
       box-shadow:
-        0 5px 15px #00000055,
-        inset 0 0 25px #806b4430;
+        0 6px 18px #00000099,
+        inset 0 0 40px #806b4438;
     }
 
     section h2 {
       margin: 0 0 16px;
-      padding-bottom: 10px;
+      padding-bottom: 16px;
+      background: url("images/brass_rule_paper.png") 0 100% / 100% 6px no-repeat;
       color: #5b4426;
       font-size: 1.65rem;
       font-weight: normal;
-      border-bottom: 1px solid #a58a55;
     }
 
     section p,
@@ -169,7 +187,7 @@
     .section-label {
       display: block;
       margin-bottom: 5px;
-      color: #887047;
+      color: #74592f;
       font-size: 0.72rem;
       letter-spacing: 2px;
       text-transform: uppercase;
@@ -181,6 +199,11 @@
       margin-top: 20px;
       padding-top: 18px;
       border-top: 1px solid #a58a55;
+    }
+
+    section h2 + .diary-entry {
+      padding-top: 4px;
+      border-top: 0;
     }
 
     .diary-entry h3 {
@@ -238,7 +261,7 @@
       margin-top: 25px;
       padding: 15px;
       border-left: 3px solid #94713a;
-      background: #cabb98;
+      background: #b9a37526;
       font-style: italic;
     }
 
@@ -311,15 +334,13 @@
     /* Footer */
 
     footer {
+      position: relative;
       text-align: center;
-      padding: 30px 20px;
-      background: linear-gradient(
-        180deg,
-        #292219,
-        #171410
-      );
-      border-top: 2px solid var(--brass);
-      color: var(--muted);
+      padding: 42px 20px 30px;
+      background:
+        linear-gradient(#0000, #00000066),
+        url("images/walnut.jpg") 50% -1100px / 1920px;
+      color: #b8a888;
       font-size: 0.85rem;
     }
 
@@ -334,7 +355,7 @@
     @media (max-width: 600px) {
       nav {
         gap: 8px 18px;
-        padding: 13px 8px;
+        padding: 20px 8px 13px;
       }
 
       nav a {
@@ -353,6 +374,7 @@
 
       section h2 {
         font-size: 1.4rem;
+        background-size: 100% 4px;
       }
 
       .figure-pair {
@@ -376,7 +398,22 @@
       }
 
       .intro {
-        padding: 20px 10px;
+        padding: 28px 10px;
+        background-size: 100% 9px;
+      }
+
+      header::after,
+      footer::before {
+        height: 18px;
+        background-size: 8px 18px;
+      }
+
+      header::after {
+        bottom: -10px;
+      }
+
+      footer::before {
+        top: -5px;
       }
     }
   </style>
