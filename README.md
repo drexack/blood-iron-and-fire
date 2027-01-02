@@ -8,6 +8,7 @@ A historical overhaul for Empire: Total War, set around 1660.
 The MIT licence in `LICENSE` does not apply to pictures of museum paintings on this site. That includes the portraits in `images/portraits_rulers.jpg` and `images/portraits_ingame.jpg`, which were made from public-domain paintings.
 The paintings of the 17th century listed here keep the licence given in the table. For Khotyn and ’s-Hertogenbosch no page of the museum itself was found, so those links lead to other sources.
 The `loading_` pictures are screenshots from the mod: the paintings in them are cropped, a little darker and warmer, and extended at the lower edge with their own paint. `main_menu_paintings.jpg` is a screenshot too: its two paintings are cropped, matched in colour and joined.
+The pictures `images/technology_page_*.jpg` and `images/technology_paintings.jpg` are screenshots from the mod with cropped period paintings and one drawing, all in the public domain. Painter, title, year, museum and source of each are listed in diary entry 016.
 The wood in `images/walnut.jpg` is made from the photograph [Black Walnut Veneer 02](https://polyhaven.com/a/black_walnut_veneer_02) by Poly Haven, CC0.
 
 | File | Painting | Painter | Museum | Licence |
