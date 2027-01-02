@@ -1,6 +1,8 @@
 # blood-iron-and-fire
 A historical overhaul for Empire: Total War, set around 1660.
 
+**Website and dev diary: https://drexack.github.io/blood-iron-and-fire/**
+
 ## Licence
 
 The MIT licence in `LICENSE` does not apply to pictures of museum paintings on this site. That includes the portraits in `images/portraits_rulers.jpg` and `images/portraits_ingame.jpg`, which were made from public-domain paintings.
